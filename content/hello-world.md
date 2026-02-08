@@ -1,6 +1,7 @@
 ---
 date: 2026-02-05
 draft: false
+publish: true
 summary: A test post to verify the Model Citizen publishing pipeline.
 tags:
 - meta
